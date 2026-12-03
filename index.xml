@@ -7,6 +7,7 @@
 <teacher xmlns:s="https//hadi.com/"
  xmlns:h="https//hadi.com/2606b">
 
+ 
     <s:student>
         <s:name>Hadi</s:name>
         <s:age>16</s:age>
