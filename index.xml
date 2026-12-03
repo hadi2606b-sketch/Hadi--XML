@@ -1,0 +1,30 @@
+<?xml version="1.0" ?> <!-- xml version -->
+<!-- connect with css -->
+<?xml-stylesheet href="./style.css" ?>
+  
+<!-- xmlns = Extensible markup language namespace -->
+
+<teacher xmlns:s="https//hadi.com/"
+ xmlns:h="https//hadi.com/2606b">
+
+    <s:student>
+        <s:name>Hadi</s:name>
+        <s:age>16</s:age>
+        <s:batch>2606b</s:batch>
+        <s:email>hadi2606b2aptechgdn.net</s:email>
+        <s:github>hadi2606b-sketch!</s:github>
+        <s:semester>Semester 2</s:semester>
+        <s:project>Beautifulbeaches.vercel.apps</s:project>
+        <s:lab>Lab 6</s:lab>
+    </s:student>
+
+    <h:student>
+        <h:institute>Aptech learning </h:institute>
+        <h:center>Garden Center</h:center>
+        <h:building>APWA COMPLEX</h:building>
+        <h:city>Karachi</h:city>
+        <h:state>Sindh</h:state>
+        <h:country>Pakistan</h:country>
+        <h:continuent>Asia</h:continuent>
+    </h:student>
+</teacher>

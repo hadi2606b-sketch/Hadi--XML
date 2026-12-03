@@ -1,0 +1,112 @@
+ /* import namespace */
+ @namespace s url("https//hadi.com/");
+ @namespace h url("https//hadi.com/2606b");
+
+ teacher {
+     background-color: rgb(211, 211, 211);
+ }
+
+ s|student {
+     color: rgb(194, 0, 0);
+     display: block;
+     text-align: center;
+     font-size: 20px;
+     margin-top: 10px;
+     border-radius: 150px;
+     border: 1px solid hsl(197, 56%, 29%);
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+ }
+
+ h|student {
+     color: #168178;
+     display: block;
+     text-align: center;
+     font-size: 20px;
+     margin-top: 10px;
+     border-radius: 150px;
+     border: 1px solid #cf8f18;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+ }
+
+ /* h|student */
+ h|institute {
+     display: block;
+     padding: 5px;
+ }
+
+ h|center {
+     display: block;
+     padding: 5px;
+ }
+
+ h|building {
+     display: block;
+     padding: 5px;
+ }
+
+
+ h|city {
+     display: block;
+     padding: 5px;
+ }
+
+ h|state {
+     display: block;
+     padding: 5px;
+ }
+
+
+ h|country {
+     display: block;
+     padding: 5px;
+ }
+
+
+ h|continuent {
+     display: block;
+     padding: 5px;
+ }
+
+ /* s|student */
+ s|name {
+     display: block;
+     padding: 5px;
+ }
+
+ s|age {
+     display: block;
+     padding: 5px;
+ }
+
+ s|email {
+     display: block;
+     padding: 5px;
+ }
+
+
+ s|batch {
+     display: block;
+     padding: 5px;
+ }
+
+
+ s|github {
+     display: block;
+     padding: 5px;
+ }
+
+
+ s|semester {
+     display: block;
+     padding: 5px;
+ }
+
+ s|project {
+     display: block;
+     padding: 5px;
+ }
+
+ s|lab {
+     display: block;
+     padding: 5px;
+ }
