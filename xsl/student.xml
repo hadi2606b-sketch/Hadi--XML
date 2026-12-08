@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<?xml-stylesheet href="student.xsl"  type="text/xsl" ?>
+
+<university>
+    <teacher>
+        <student id="1">
+            <name>Awj bhai</name>
+            <age>16</age>
+            <education>nine</education>
+            <enroll>true</enroll>
+        </student>
+        <student id="2">
+            <name>ali</name>
+            <age>16</age>
+            <education>matric</education>
+            <enroll>true</enroll>
+        </student>
+        <student id="3">
+            <name>hadi</name>
+            <age>16</age>
+            <education>inter</education>
+            <enroll>false</enroll>
+        </student>
+        <student id="4">
+            <name>furqan</name>
+            <age>16</age>
+            <education>university</education>
+            <enroll>true</enroll>
+        </student>
+    </teacher>
+</university>

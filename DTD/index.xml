@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- <!DOCTYPE note SYSTEM "style.dtd"> -->
+
+
+    <!-- internal method -->
+<!DOCTYPE note
+[
+<!ELEMENT note (to,from,heading,body)>
+<!ELEMENT to (#PCDATA)>
+<!ELEMENT from (#PCDATA)>
+<!ELEMENT heading (#PCDATA)>
+<!ELEMENT body (#PCDATA)>
+]>
+
+<note>
+    <to>AKbar</to>
+    <from>hadi</from>
+    <heading>my name is ALI Akbar</heading>
+    <body>you are invited on my birthday</body>
+</note>

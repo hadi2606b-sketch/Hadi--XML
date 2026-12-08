@@ -1,0 +1,14 @@
+
+table tr{
+  text-align: center;
+  
+}
+table tr th{
+width: 200px;
+text-align: center;
+}
+
+.data-table{
+    justify-content: center;
+    display: flex;
+}
