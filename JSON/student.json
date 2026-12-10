@@ -1,0 +1,25 @@
+[
+    {
+        "name": "hadi",
+        "id": 1,
+        "education": "masters",
+        "courseprice": 500.0,
+        "enrolment": true
+    },
+
+    {
+        "name": "ubaid",
+        "id": 2,
+        "education": "PHD",
+        "courseprice": 500.0,
+        "enrolment": false
+    },
+
+    {
+        "name": "ahamd",
+        "id": 3,
+        "education": "bachelor",
+        "courseprice": 500.0,
+        "enrolment": true
+    },
+]
