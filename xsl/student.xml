@@ -2,7 +2,6 @@
 <?xml-stylesheet href="student.xsl"  type="text/xsl" ?>
 
 
-
 <university>
     <teacher>
         <student id="1">

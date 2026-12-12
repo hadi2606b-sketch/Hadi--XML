@@ -2,20 +2,20 @@ var rform = document.getElementById("register")
 var names = document.getElementById("inputname4")
 var email = document.getElementById("inputEmail4")
 var password = document.getElementById("inputPassword")
+var nums = document.getElementById("inputnum")
 var address = document.getElementById("inputAddress")
 var city = document.getElementById("inputcity")
 var states = document.getElementById("inputState")
 var zip = document.getElementById("inputZip")
-var nums = document.getElementById("inputnum")
 var ud = document.getElementById("user-data")
 
 rform.onsubmit = function (e){
     e.preventDefault();
     var user = {
         names:names.value,
-        nums:nums.value,
         email:email.value,
         password:password.value,
+        nums:nums.value,
         address:address.value,
         city:city.value,
         states:states.value,
@@ -30,9 +30,9 @@ rform.onsubmit = function (e){
     var data = JSON.parse(datalist)
 
    ud.innerHTML += "<tr><td>"+data.names+"</td>"
-   +"<td>"+data.nums+"</td>"
    +"<td>"+data.email+"</td>"
    +"<td>"+data.password+"</td>"
+   +"<td>"+data.nums+"</td>"
    +"<td>"+data.address+"</td>"
    +"<td>"+data.city+"</td>"
    +"<td>"+data.states+"</td>"
