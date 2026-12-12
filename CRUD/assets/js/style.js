@@ -38,3 +38,4 @@ rform.onsubmit = function (e){
    +"<td>"+data.states+"</td>"
    +"<td>"+data.zip+"</td>"
    "</tr>"
+   

@@ -18,6 +18,7 @@
                     </tr>
                     <tbody>
                         
+       
                         <xsl:for-each select="university/teacher/student">
                             <tr>
                             <td><xsl:value-of select="@id"/></td>
