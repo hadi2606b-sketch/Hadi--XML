@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <form id="register" class="row g-3 p-5">
+        <div class="col-md-6">
+            <label for="inputname4" class="form-label">Name</label>
+            <input type="text" class="form-control" id="inputname4">
+        </div>
+        <div class="col-md-6">
+            <label for="inputEmail4" class="form-label">Email</label>
+            <input type="email" class="form-control" id="inputEmail4">
+        </div>
+        <div class="col-md-6">
+            <label for="inputPassword4" class="form-label">Password</label>
+            <input type="password" class="form-control" id="inputPassword">
+        </div>
+        <div class="col-12">
+            <label for="inputnum" class="form-label">Number</label>
+            <input type="text" class="form-control" id="inputnum" placeholder="1234 Main St">
+        </div>
+        <div class="col-12">
+            <label for="inputAddress" class="form-label">Address</label>
+            <input type="number" class="form-control" id="inputAddress">
+        </div>
+        <div class="col-12">
+            <label for="inputcity" class="form-label">city</label>
+            <input type="text" class="form-control" id="inputcity" placeholder="karachi">
+        </div>
+        <div class="col-md-4">
+            <label for="inputState" class="form-label">State</label>
+            <select id="inputState" class="form-select">
+                <option>Sindh</option>
+                <option>Gilgit Baltistan</option>
+                <option>KPK</option>
+                <option>Punjab</option>
+                <option>Balochistan</option>
+            </select>
+        </div>
+        <div class="col-md-2">
+            <label for="inputZip" class="form-label">Zip</label>
+            <input type="text" class="form-control" id="inputZip">
+        </div>
+       
+        <div class="col-12">
+            <button type="submit" class="btn btn-primary">submit form</button>
+        </div>
+    </form>
+
+    <section class="p-4">
+        <table class="table table-hover">
+
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Address</th>
+                    <th>City</th>
+                    <th>State</th>
+                    <th>zip</th>
+                    <th>password</th>
+
+                </tr>
+            </thead>
+            <tbody id="user-data">
+
+            </tbody>
+        </table>
+    </section>
+
+
+<script src="./style.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
